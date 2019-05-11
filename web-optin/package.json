@@ -14,8 +14,8 @@
     "react-helmet": "^5.2.0"
   },
   "scripts": {
-    "start": "gatsby develop",
-    "build": "gatsby build",
+    "start": "node init && gatsby develop",
+    "build": "node init && gatsby build",
     "serve": "gatsby serve",
     "prod": "gatsby build && rm ../api/public -rf && mv public ../api"
   },
