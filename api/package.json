@@ -5,8 +5,8 @@
   "author": "rrsilaya <rrsilaya@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "start": "backpack",
-    "build": "backpack build",
+    "start": "node init && backpack",
+    "build": "node init && backpack build",
     "seed": "mysql -u root -p < ./src/config/database.sql"
   },
   "dependencies": {
