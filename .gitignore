@@ -58,4 +58,3 @@ buck-out/
 .cache
 web-optin/public
 api/public
-config.bat
